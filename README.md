@@ -22,7 +22,7 @@ I experimented with changing the assignment threshold and my original suspission
 Empty cell percentage has zero effect on nodes expanded percentage with values ranging from 0.25 - 0.75 for 9x9 puzzles
 Same for 16x16 puzzles but interestingly enough, 0 nodes are pruned on 16x16 puzzles
 
-###############################
+###############################\n
 INTERMITTENT FEASABILITY CHECKS
 ###############################
 
